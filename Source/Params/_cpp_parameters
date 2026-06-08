@@ -165,6 +165,36 @@ rf_axis_z                 Real        0.0
 #impose rotational velocity bc
 rf_rad                    Real         0.0
 
+# if true, define a gaussian volumetric thermal source term
+add_thermal_src             bool           false
+
+# thermal source: pulse energy [erg]
+thermal_E_pulse            Real           0.0
+
+# thermal source: gaussian spatial radius [cm]
+thermal_radius             Real           0.0
+
+# thermal source: pulse frequency [Hz]
+thermal_frequency          Real           0.0
+
+# thermal source: pulse duration (FWHM) [s]
+thermal_pulse_dur          Real           0.0
+
+# thermal source: total laser on-duration [s]
+thermal_laser_dur          Real           0.0
+
+# thermal source: start time [s]
+thermal_start_time         Real           0.0
+
+# thermal source: x-location [cm]
+thermal_loc_x              Real           0.0
+
+# thermal source: y-location [cm]
+thermal_loc_y              Real           0.0
+
+# thermal source: z-location [cm]
+thermal_loc_z              Real           0.0
+
 #-----------------------------------------------------------------------------
 # category: diffusion
 #-----------------------------------------------------------------------------

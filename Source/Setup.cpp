@@ -766,4 +766,8 @@ PeleC::set_active_sources()
   if (do_rf) {
     src_list.push_back(rot_src);
   }
+
+  if (add_thermal_src) {
+    src_list.push_back(thermal_src);
+  }
 }

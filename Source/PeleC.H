@@ -38,6 +38,7 @@ enum sources {
   les_src,
   soot_src,
   rot_src,
+  thermal_src,
 #ifdef PELE_USE_MASA
   mms_src,
 #endif
@@ -383,6 +384,17 @@ public:
     const amrex::MultiFab& state_old,
     const amrex::MultiFab& state_new,
     amrex::MultiFab& rot_src,
+    int ng);
+
+  void construct_old_thermal_source(amrex::Real time, amrex::Real dt);
+
+  void construct_new_thermal_source(amrex::Real time, amrex::Real dt);
+
+  void fill_thermal_source(
+    amrex::Real time,
+    amrex::Real dt,
+    const amrex::MultiFab& state,
+    amrex::MultiFab& thermal_src,
     int ng);
 
   void getLESTerm(

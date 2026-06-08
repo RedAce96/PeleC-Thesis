@@ -52,6 +52,10 @@ PeleC::construct_old_source(
     construct_old_rot_source(time, dt);
     break;
 
+  case thermal_src:
+    construct_old_thermal_source(time, dt);
+    break;
+
   default:
     amrex::Abort("Unrecognized source term");
     break;
@@ -106,6 +110,10 @@ PeleC::construct_new_source(
 
   case rot_src:
     construct_new_rot_source(time, dt);
+    break;
+
+  case thermal_src:
+    construct_new_thermal_source(time, dt);
     break;
 
   default:
